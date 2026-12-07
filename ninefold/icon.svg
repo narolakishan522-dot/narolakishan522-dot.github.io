@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs><clipPath id="r"><rect width="1024" height="1024" rx="230"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect width="1024" height="1024" fill="#1F9D6B"/>
+    <circle cx="90" cy="150" r="350" fill="#27AB78"/>
+    <circle cx="940" cy="940" r="380" fill="#18875B"/>
+  </g>
+  <path d="M250 222 H660 L800 362 V752 a50 50 0 0 1 -50 50 H250 a50 50 0 0 1 -50 -50 V272 a50 50 0 0 1 50 -50 Z" fill="#FFFFFF"/>
+  <g stroke="#CFEDDF" stroke-width="14" stroke-linecap="round">
+    <line x1="400" y1="250" x2="400" y2="775"/><line x1="600" y1="250" x2="600" y2="775"/>
+    <line x1="228" y1="415" x2="772" y2="415"/><line x1="228" y1="610" x2="772" y2="610"/>
+  </g>
+  <path d="M660 222 L800 362 H700 a40 40 0 0 1 -40 -40 Z" fill="#BFE6D2"/>
+  <rect x="432" y="445" width="136" height="136" rx="36" fill="#FFC94D"/>
+  <g font-family="Fredoka, 'Arial Rounded MT Bold', Nunito, sans-serif" font-weight="700" text-anchor="middle">
+    <text x="512" y="562" font-size="140" fill="#7A4A00">9</text>
+    <text x="300" y="370" font-size="120" fill="#1F9D6B">1</text>
+    <text x="300" y="565" font-size="120" fill="#1F9D6B">5</text>
+    <text x="300" y="760" font-size="120" fill="#1F9D6B">3</text>
+    <text x="700" y="760" font-size="120" fill="#1F9D6B">7</text>
+  </g>
+</svg>
